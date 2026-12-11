@@ -175,10 +175,11 @@ export default function HomePage() {
             </button>
 
             {/* ── SECURE CARGO ── */}
-            <button
-              type="button"
-              onClick={() => setCargoOpen(true)}
-              className="group flex flex-col h-full border border-zinc-800 bg-[#0a0c10]/60 p-6 text-left hover:border-amber-500/60 hover:bg-amber-950/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-400 transition-colors"
+            <a
+              href="https://securecargo.tools"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col h-full border border-zinc-800 bg-[#0a0c10]/60 p-6 text-left hover:border-purple-500/60 hover:bg-purple-950/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-400 transition-colors"
             >
               <div className="flex items-center gap-2 mb-5">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-amber-400" />
@@ -203,9 +204,9 @@ export default function HomePage() {
               </p>
 
               <span className="mt-auto pt-4 border-t border-zinc-800 text-xs tracking-widest uppercase text-amber-400 group-hover:text-amber-300 transition-colors">
-                See what we&apos;re building →
+                Explore SECURE Cargo →
               </span>
-            </button>
+            </a>
           </div>
         </div>
 
@@ -598,13 +599,14 @@ export default function HomePage() {
                   ))}
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => setCargoOpen(true)}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white text-xs tracking-widest uppercase transition-colors"
+                <a
+                  href="https://securecargo.tools"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-purple-700 hover:bg-purple-600 text-white text-xs tracking-widest uppercase transition-colors"
                 >
-                  LEARN MORE →
-                </button>
+                  VISIT SECURECARGO.TOOLS →
+                </a>
               </div>
 
               <div className="p-10 bg-zinc-900/30">
@@ -821,12 +823,14 @@ export default function HomePage() {
               >
                 MetaWork
               </a>
-              <button
-                onClick={() => setCargoOpen(true)}
-                className="hover:text-amber-400 transition-colors tracking-widest uppercase"
+              <a
+                href="https://securecargo.tools"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-purple-400 transition-colors tracking-widest uppercase"
               >
                 SECURE Cargo
-              </button>
+              </a>
               <button
                 onClick={() => setDepinOpen(true)}
                 className="hover:text-teal-400 transition-colors tracking-widest uppercase"
